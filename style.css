@@ -1458,3 +1458,10 @@ ul {
 .education-section .section-heading h2 span {
     color: #31566b !important;
 }
+
+
+/* Education heading highlight: clearly visible royal blue */
+#education .section-heading h2 span {
+    color: #2563eb !important;
+    -webkit-text-fill-color: #2563eb !important;
+}
