@@ -8,8 +8,8 @@
     --surface: #ffffff;
     --primary: #182b3a;
     --secondary: #52616b;
-    --accent: #e87945;
-    --accent-light: #fce8dc;
+    --accent: #4b8580;
+    --accent-light: #e6f0f2;
     --border: #e8e5df;
     --teal: #4b8580;
     --white: #ffffff;
@@ -126,7 +126,7 @@ ul {
     display: flex;
     align-items: center;
     background:
-        radial-gradient(circle at 85% 20%, #f4e5d7 0%, transparent 35%),
+        radial-gradient(circle at 85% 20%, #e8f0f3 0%, transparent 35%),
         var(--background);
 }
 
@@ -261,7 +261,7 @@ ul {
     height: 145px;
     margin: 0 auto 25px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #e87945, #f5b58e);
+    background: linear-gradient(135deg, #4b8580, #b9d0d8);
     color: white;
     font-family: 'Outfit', sans-serif;
     font-size: 52px;
@@ -293,7 +293,7 @@ ul {
 .profile-tags span,
 .project-tags span {
     background: var(--accent-light);
-    color: #a8512b;
+    color: #31566b;
     padding: 6px 10px;
     border-radius: 5px;
     font-size: 11px;
@@ -1025,7 +1025,7 @@ ul {
 
 .footer .logo span,
 .footer-content .logo span {
-    color: #f19a68 !important;
+    color: #4b8580 !important;
 }
 
 .footer-content p,
@@ -1096,7 +1096,7 @@ ul {
 .footer .logo span,
 .footer-content .logo span,
 .footer a.logo span {
-    color: #ffb27f !important;
+    color: #4b8580 !important;
 }
 
 .footer-content p,
@@ -1109,7 +1109,7 @@ ul {
 }
 
 .footer-content > a:last-child:hover {
-    color: #ffcfaa !important;
+    color: #31566b !important;
 }
 
 
@@ -1119,7 +1119,7 @@ ul {
     background:
         radial-gradient(ellipse at 14% 18%, rgba(130, 190, 177, 0.24), transparent 36%),
         radial-gradient(ellipse at 88% 82%, rgba(244, 190, 153, 0.28), transparent 36%),
-        linear-gradient(125deg, #edf5f3 0%, #f3f5f7 52%, #fbf0e8 100%) !important;
+        linear-gradient(125deg, #edf5f3 0%, #f3f5f7 52%, #f0f4f5 100%) !important;
     color: #203447 !important;
 }
 
@@ -1157,7 +1157,7 @@ ul {
 .footer .logo span,
 .footer-content .logo span,
 .footer a.logo span {
-    color: #e87945 !important;
+    color: #4b8580 !important;
 }
 
 .footer-content p,
@@ -1166,7 +1166,7 @@ ul {
 }
 
 .footer-content > a:last-child:hover {
-    color: #c65f32 !important;
+    color: #31566b !important;
 }
 
 
@@ -1208,7 +1208,7 @@ ul {
 .footer .logo span,
 .footer-content .logo span,
 .footer a.logo span {
-    color: #e87945 !important;
+    color: #4b8580 !important;
 }
 
 .footer-content p,
@@ -1217,7 +1217,7 @@ ul {
 }
 
 .footer-content > a:last-child:hover {
-    color: #e87945 !important;
+    color: #4b8580 !important;
 }
 
 
@@ -1263,7 +1263,7 @@ ul {
 .footer .logo span,
 .footer-content .logo span,
 .footer a.logo span {
-    color: #e87945 !important;
+    color: #4b8580 !important;
 }
 
 .footer-content p,
@@ -1272,7 +1272,7 @@ ul {
 }
 
 .footer-content > a:last-child:hover {
-    color: #e87945 !important;
+    color: #4b8580 !important;
 }
 
 
@@ -1280,7 +1280,7 @@ ul {
 
 .contact-section {
     background:
-        linear-gradient(115deg, #e2f1ed 0%, #f1f3f1 48%, #f8e8dc 100%) !important;
+        linear-gradient(115deg, #e2f1ed 0%, #f1f3f1 48%, #e6f0f2 100%) !important;
     color: #182b3a !important;
     position: relative !important;
     overflow: hidden !important;
@@ -1321,7 +1321,7 @@ ul {
 .footer .logo span,
 .footer-content .logo span,
 .footer a.logo span {
-    color: #e87945 !important;
+    color: #4b8580 !important;
 }
 
 .footer-content p,
@@ -1330,7 +1330,7 @@ ul {
 }
 
 .footer-content > a:last-child:hover {
-    color: #c65f32 !important;
+    color: #31566b !important;
 }
 
 
@@ -1377,4 +1377,48 @@ ul {
         font-size: clamp(38px, 10vw, 48px) !important;
         letter-spacing: -1px !important;
     }
+}
+
+
+/* ===== FINAL COOL-TONE PORTFOLIO PALETTE ===== */
+:root {
+    --accent: #4b8580;
+    --accent-light: #e6f0f2;
+    --teal: #4b8580;
+}
+
+.logo span,
+.nav-links a:hover,
+.nav-button:hover,
+.hero h1 span,
+.section-heading h2 span,
+.btn-secondary:hover,
+.hero-socials a:hover,
+.about-number,
+.text-link,
+.year,
+.project-icon,
+.skill-card > span,
+.floating-card span {
+    color: #4b8580 !important;
+}
+
+.btn-primary:hover {
+    background: #4b8580 !important;
+}
+
+.btn-secondary:hover {
+    border-color: #4b8580 !important;
+}
+
+.education-card:hover,
+.project-card:hover,
+.skill-card:hover {
+    border-color: #4b8580 !important;
+}
+
+.profile-tags span,
+.project-tags span {
+    background: #e6f0f2 !important;
+    color: #31566b !important;
 }
