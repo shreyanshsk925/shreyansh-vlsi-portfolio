@@ -1332,3 +1332,14 @@ ul {
 .footer-content > a:last-child:hover {
     color: #c65f32 !important;
 }
+
+
+/* ===== USE A CONSISTENT NAVY TEXT COLOUR IN HERO ===== */
+
+.hero h1 span {
+    color: #182b3a !important;
+}
+
+.section-heading h2 span {
+    color: #182b3a !important;
+}
