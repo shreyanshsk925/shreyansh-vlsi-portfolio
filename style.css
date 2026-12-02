@@ -991,3 +991,48 @@ ul {
         font-size: 22px;
     }
 }
+
+
+/* ===== CONTACT AND FOOTER CONTRAST POLISH ===== */
+
+.contact-section {
+    background:
+        radial-gradient(circle at 12% 18%, rgba(75, 133, 128, 0.22), transparent 32%),
+        radial-gradient(circle at 88% 82%, rgba(232, 121, 69, 0.18), transparent 30%),
+        linear-gradient(135deg, #142b3b 0%, #0d1728 58%, #172b3a 100%) !important;
+    color: #ffffff !important;
+}
+
+.contact-content h2 {
+    color: #ffffff !important;
+}
+
+.contact-description {
+    color: #d9e3eb !important;
+}
+
+.footer {
+    background: #142b3b !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.16) !important;
+}
+
+.footer .logo,
+.footer-content .logo {
+    color: #ffffff !important;
+    opacity: 1 !important;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+
+.footer .logo span,
+.footer-content .logo span {
+    color: #f19a68 !important;
+}
+
+.footer-content p,
+.footer-content > a:last-child {
+    color: #d9e3eb !important;
+}
+
+.footer-content > a:last-child:hover {
+    color: #ffffff !important;
+}
