@@ -1274,3 +1274,61 @@ ul {
 .footer-content > a:last-child:hover {
     color: #e87945 !important;
 }
+
+
+/* ===== CONTACT AREA + SEPARATE FOOTER STRIP ===== */
+
+.contact-section {
+    background:
+        linear-gradient(115deg, #e2f1ed 0%, #f1f3f1 48%, #f8e8dc 100%) !important;
+    color: #182b3a !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+/* Remove the decorative ring from earlier versions */
+.contact-section::before,
+.contact-section::after {
+    display: none !important;
+    content: none !important;
+}
+
+.contact-content h2 {
+    color: #182b3a !important;
+    text-shadow: none !important;
+}
+
+.contact-description {
+    color: #52616b !important;
+}
+
+/* A separate, plain-colour footer band */
+.footer {
+    background: #e3ece9 !important;
+    border-top: 1px solid #d1dfda !important;
+}
+
+.footer .logo,
+.footer-content .logo,
+.footer a.logo,
+.footer-content a.logo {
+    color: #182b3a !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    text-shadow: none !important;
+}
+
+.footer .logo span,
+.footer-content .logo span,
+.footer a.logo span {
+    color: #e87945 !important;
+}
+
+.footer-content p,
+.footer-content > a:last-child {
+    color: #52616b !important;
+}
+
+.footer-content > a:last-child:hover {
+    color: #c65f32 !important;
+}
