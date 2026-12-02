@@ -1219,3 +1219,58 @@ ul {
 .footer-content > a:last-child:hover {
     color: #e87945 !important;
 }
+
+
+/* ===== FINAL CLEAN, SOFT CONTACT DESIGN ===== */
+
+.contact-section {
+    background: linear-gradient(120deg, #eef5f4 0%, #f5f6f7 55%, #fbf1e9 100%) !important;
+    color: #182b3a !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.contact-section::before,
+.contact-section::after {
+    display: none !important;
+    content: none !important;
+}
+
+.contact-content h2 {
+    color: #182b3a !important;
+    text-shadow: none !important;
+}
+
+.contact-description {
+    color: #52616b !important;
+}
+
+.footer {
+    background: #edf2f1 !important;
+    border-top: 1px solid #dce5e3 !important;
+}
+
+.footer .logo,
+.footer-content .logo,
+.footer a.logo,
+.footer-content a.logo {
+    color: #182b3a !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    text-shadow: none !important;
+}
+
+.footer .logo span,
+.footer-content .logo span,
+.footer a.logo span {
+    color: #e87945 !important;
+}
+
+.footer-content p,
+.footer-content > a:last-child {
+    color: #52616b !important;
+}
+
+.footer-content > a:last-child:hover {
+    color: #e87945 !important;
+}
