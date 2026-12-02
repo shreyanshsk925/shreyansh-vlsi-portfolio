@@ -1343,3 +1343,38 @@ ul {
 .section-heading h2 span {
     color: #182b3a !important;
 }
+
+
+/* ===== REFINED HERO TYPOGRAPHY ===== */
+
+/* Keep the name in the same navy colour as the main heading */
+.hero h1 span,
+.section-heading h2 span {
+    color: #182b3a !important;
+}
+
+/* Reduce oversized heading to a cleaner, reference-style scale */
+.hero h1 {
+    font-size: clamp(42px, 4.6vw, 60px) !important;
+    line-height: 1.12 !important;
+    letter-spacing: -1.4px !important;
+    font-weight: 700 !important;
+    margin-bottom: 18px !important;
+}
+
+.hero h2 {
+    font-size: 20px !important;
+    font-weight: 600 !important;
+}
+
+.hero-content > p {
+    font-size: 15px !important;
+    line-height: 1.85 !important;
+}
+
+@media (max-width: 650px) {
+    .hero h1 {
+        font-size: clamp(38px, 10vw, 48px) !important;
+        letter-spacing: -1px !important;
+    }
+}
