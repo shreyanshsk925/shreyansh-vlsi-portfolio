@@ -693,7 +693,6 @@ ul {
     }
 
 }
-```css
 
 /* PROFILE PHOTO */
 
@@ -818,4 +817,86 @@ ul {
         text-align: center;
     }
 
+}
+
+
+/* ===== CONTACT SECTION - FINAL ICON DESIGN ===== */
+
+.contact-section {
+    background: #0b1224 !important;
+    color: #ffffff !important;
+    text-align: center;
+    padding: 90px 0;
+}
+
+.contact-content h2 {
+    color: #ffffff;
+    font-family: 'Outfit', sans-serif;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.contact-description {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #c4ccda;
+    font-size: 15px;
+}
+
+.social-icons {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-wrap: wrap;
+    gap: 22px !important;
+    margin: 38px auto 10px !important;
+}
+
+.social-icons a {
+    width: 64px !important;
+    height: 64px !important;
+    min-width: 64px !important;
+    min-height: 64px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 50% !important;
+    background: #ffffff !important;
+    color: #172b3a !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.social-icons a svg {
+    display: block !important;
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+    min-height: 34px !important;
+}
+
+.social-icons a:nth-child(2) { color: #171515 !important; }
+.social-icons a:nth-child(3) { color: #0a66c2 !important; }
+.social-icons a:nth-child(4) { color: #25d366 !important; }
+
+.social-icons a:hover {
+    transform: translateY(-6px) scale(1.06);
+    box-shadow: 0 12px 30px rgba(0, 197, 232, 0.25);
+}
+
+.footer {
+    background: #0b1224 !important;
+    border-top: 1px solid #26344a !important;
+}
+
+.footer-content p,
+.footer-content > a:last-child {
+    color: #c4ccda !important;
+}
+
+@media (max-width: 650px) {
+    .contact-content h2 { font-size: 34px; }
+    .social-icons { gap: 15px !important; }
 }
