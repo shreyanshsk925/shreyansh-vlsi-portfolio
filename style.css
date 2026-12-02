@@ -1168,3 +1168,54 @@ ul {
 .footer-content > a:last-child:hover {
     color: #c65f32 !important;
 }
+
+
+/* ===== PLAIN CONTACT AND FOOTER BACKGROUND ===== */
+
+.contact-section {
+    background: #f8f7f3 !important;
+    color: #182b3a !important;
+}
+
+.contact-section::before {
+    display: none !important;
+}
+
+.contact-content h2 {
+    color: #182b3a !important;
+    text-shadow: none !important;
+}
+
+.contact-description {
+    color: #52616b !important;
+}
+
+.footer {
+    background: #ffffff !important;
+    border-top: 1px solid #e8e5df !important;
+}
+
+.footer .logo,
+.footer-content .logo,
+.footer a.logo,
+.footer-content a.logo {
+    color: #182b3a !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    text-shadow: none !important;
+}
+
+.footer .logo span,
+.footer-content .logo span,
+.footer a.logo span {
+    color: #e87945 !important;
+}
+
+.footer-content p,
+.footer-content > a:last-child {
+    color: #52616b !important;
+}
+
+.footer-content > a:last-child:hover {
+    color: #e87945 !important;
+}
