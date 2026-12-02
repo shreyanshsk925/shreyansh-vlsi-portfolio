@@ -1479,3 +1479,10 @@ ul {
     color: #182b3a !important;
     -webkit-text-fill-color: #182b3a !important;
 }
+
+
+/* FINAL OVERRIDE: Education & Training must both be dark navy */
+section#education div.container div.section-heading h2 span {
+    color: #182b3a !important;
+    -webkit-text-fill-color: #182b3a !important;
+}
