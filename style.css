@@ -1111,3 +1111,60 @@ ul {
 .footer-content > a:last-child:hover {
     color: #ffcfaa !important;
 }
+
+
+/* ===== SOFT, LIGHT CONTACT AND FOOTER THEME ===== */
+
+.contact-section {
+    background:
+        radial-gradient(ellipse at 14% 18%, rgba(130, 190, 177, 0.24), transparent 36%),
+        radial-gradient(ellipse at 88% 82%, rgba(244, 190, 153, 0.28), transparent 36%),
+        linear-gradient(125deg, #edf5f3 0%, #f3f5f7 52%, #fbf0e8 100%) !important;
+    color: #203447 !important;
+}
+
+.contact-section::before {
+    border-color: rgba(32, 52, 71, 0.10);
+    box-shadow:
+        0 0 0 35px rgba(32, 52, 71, 0.025),
+        0 0 0 75px rgba(32, 52, 71, 0.018);
+}
+
+.contact-content h2 {
+    color: #1c3448 !important;
+    text-shadow: none !important;
+}
+
+.contact-description {
+    color: #526879 !important;
+}
+
+.footer {
+    background: linear-gradient(110deg, #e2eeeb 0%, #e9eff2 55%, #f5e9df 100%) !important;
+    border-top: 1px solid #d6e0df !important;
+}
+
+.footer .logo,
+.footer-content .logo,
+.footer a.logo,
+.footer-content a.logo {
+    color: #1c3448 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    text-shadow: none !important;
+}
+
+.footer .logo span,
+.footer-content .logo span,
+.footer a.logo span {
+    color: #e87945 !important;
+}
+
+.footer-content p,
+.footer-content > a:last-child {
+    color: #526879 !important;
+}
+
+.footer-content > a:last-child:hover {
+    color: #c65f32 !important;
+}
