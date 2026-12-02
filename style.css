@@ -1465,3 +1465,10 @@ ul {
     color: #2563eb !important;
     -webkit-text-fill-color: #2563eb !important;
 }
+
+
+/* Featured Projects heading: refined slate-blue accent */
+#projects .section-heading h2 span {
+    color: #385b73 !important;
+    -webkit-text-fill-color: #385b73 !important;
+}
