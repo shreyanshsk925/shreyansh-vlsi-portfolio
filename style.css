@@ -1422,3 +1422,10 @@ ul {
     background: #e6f0f2 !important;
     color: #31566b !important;
 }
+
+
+/* Match Gmail mark sizing with the other contact icons */
+.social-icons a:first-child svg {
+    width: 36px !important;
+    height: 36px !important;
+}
