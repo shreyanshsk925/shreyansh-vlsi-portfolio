@@ -1472,3 +1472,10 @@ ul {
     color: #385b73 !important;
     -webkit-text-fill-color: #385b73 !important;
 }
+
+
+/* Keep Education & Training heading fully dark navy */
+#education .section-heading h2 span {
+    color: #182b3a !important;
+    -webkit-text-fill-color: #182b3a !important;
+}
