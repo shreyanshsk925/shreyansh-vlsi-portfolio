@@ -1452,3 +1452,9 @@ ul {
     min-width: 46px !important;
     min-height: 46px !important;
 }
+
+
+/* Give the Education & Training heading a stronger, professional colour */
+.education-section .section-heading h2 span {
+    color: #31566b !important;
+}
