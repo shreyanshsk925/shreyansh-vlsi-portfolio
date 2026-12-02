@@ -1493,3 +1493,10 @@ section#education div.container div.section-heading h2 span {
     color: #182b3a !important;
     -webkit-text-fill-color: #182b3a !important;
 }
+
+
+/* Restore the original soft teal accent for Featured Projects */
+#projects .section-heading h2 span {
+    color: #4b8580 !important;
+    -webkit-text-fill-color: #4b8580 !important;
+}
