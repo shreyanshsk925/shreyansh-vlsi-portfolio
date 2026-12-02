@@ -900,3 +900,94 @@ ul {
     .contact-content h2 { font-size: 34px; }
     .social-icons { gap: 15px !important; }
 }
+
+
+/* ===== SIMPLE HERO PROFILE - LARGE PHOTO ===== */
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+}
+
+.hero-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+}
+
+.hero-visual {
+    min-height: 500px;
+}
+
+.profile-card {
+    width: min(100%, 480px);
+    padding: 20px;
+    border-radius: 24px;
+}
+
+.profile-circle {
+    width: 100%;
+    height: 330px;
+    margin: 0 auto 22px;
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 0;
+    border: 0;
+    background: #e8e8e8;
+}
+
+.profile-circle img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 22%;
+    border-radius: 20px;
+}
+
+.profile-card h3 {
+    font-size: 23px;
+}
+
+.profile-card > p {
+    margin-bottom: 16px;
+}
+
+.floating-card {
+    z-index: 2;
+}
+
+@media (max-width: 900px) {
+    .hero-grid {
+        grid-template-columns: 1fr 0.9fr;
+        gap: 25px;
+    }
+
+    .profile-circle {
+        height: 280px;
+    }
+}
+
+@media (max-width: 650px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-visual {
+        min-height: 390px;
+        margin-top: 25px;
+    }
+
+    .profile-card {
+        width: min(100%, 420px);
+    }
+
+    .profile-circle {
+        height: 300px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+}
