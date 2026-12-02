@@ -717,3 +717,49 @@ ul {
     border-radius: 50%;
 }
 ```
+/* FIX SOCIAL ICON SIZE AND ALIGNMENT */
+
+.social-icons {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-direction: row !important;
+    gap: 24px !important;
+    margin: 35px auto !important;
+}
+
+.social-icons a {
+    width: 58px !important;
+    height: 58px !important;
+    min-width: 58px !important;
+    min-height: 58px !important;
+    max-width: 58px !important;
+    max-height: 58px !important;
+    padding: 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-shrink: 0 !important;
+    border: 2px solid #00c5e8 !important;
+    border-radius: 50% !important;
+    color: #00c5e8 !important;
+    background: transparent !important;
+    box-sizing: border-box !important;
+}
+
+.social-icons a svg {
+    display: block !important;
+    width: 26px !important;
+    height: 26px !important;
+    min-width: 26px !important;
+    min-height: 26px !important;
+    max-width: 26px !important;
+    max-height: 26px !important;
+    flex-shrink: 0 !important;
+}
+
+.social-icons a:hover {
+    background: #00c5e8 !important;
+    color: #0b1224 !important;
+    transform: translateY(-5px);
+}
