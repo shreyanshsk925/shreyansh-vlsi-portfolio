@@ -1429,3 +1429,17 @@ ul {
     width: 36px !important;
     height: 36px !important;
 }
+
+
+/* Gmail mark: fill the circular button proportionately */
+.social-icons a:first-child {
+    overflow: hidden !important;
+}
+
+.social-icons a:first-child svg {
+    width: 46px !important;
+    height: 46px !important;
+    min-width: 46px !important;
+    min-height: 46px !important;
+    display: block !important;
+}
