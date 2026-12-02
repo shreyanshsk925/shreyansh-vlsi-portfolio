@@ -537,90 +537,38 @@ ul {
     font-size: 13px;
 }
 
-/* CONTACT SECTION */
+/* SOCIAL MEDIA ICONS */
 
-.contact-section {
-    min-height: 570px;
-    background: #0b1224;
-    color: #f4f7fc;
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    margin: 35px 0;
+}
+
+.social-icons a {
+    width: 58px;
+    height: 58px;
     display: flex;
     align-items: center;
     justify-content: center;
-    text-align: center;
-    padding: 80px 20px;
-}
-
-.contact-content {
-    max-width: 650px;
-}
-
-.contact-content h2 {
-    font-family: 'Outfit', sans-serif;
-    font-size: 46px;
-    font-weight: 800;
-    margin-bottom: 50px;
-}
-
-.contact-description {
-    color: #9aa9bd;
-    font-size: 17px;
-    line-height: 1.8;
-    margin-bottom: 28px;
-}
-
-.contact-links {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    margin-bottom: 32px;
-}
-
-.contact-links a {
     color: #00c5e8;
-    font-size: 16px;
-    transition: 0.3s;
-}
-
-.contact-links a:hover {
-    color: white;
-}
-
-.contact-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 16px;
-    flex-wrap: wrap;
-}
-
-.contact-btn {
-    display: inline-block;
-    padding: 16px 30px;
-    border-radius: 17px;
-    font-size: 15px;
-    font-weight: 700;
-    transition: 0.3s;
-}
-
-.primary-btn {
-    background: #08b5d8;
-    color: white;
-    box-shadow: 0 8px 25px rgba(0, 197, 232, 0.2);
-}
-
-.secondary-btn {
     border: 2px solid #00c5e8;
-    color: #00c5e8;
+    border-radius: 50%;
+    transition: 0.3s ease;
 }
 
-.primary-btn:hover,
-.secondary-btn:hover {
-    transform: translateY(-4px);
+.social-icons svg {
+    width: 27px;
+    height: 27px;
 }
 
-
-
-
-
+.social-icons a:hover {
+    background: #00c5e8;
+    color: #0b1224;
+    transform: translateY(-5px);
+}
 
 /* FOOTER */
 
