@@ -1036,3 +1036,78 @@ ul {
 .footer-content > a:last-child:hover {
     color: #ffffff !important;
 }
+
+
+/* ===== HIGH-CONTRAST CONTACT + FOOTER FINISH ===== */
+
+/* Give the contact area a more visible, layered background */
+.contact-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 15% 20%, rgba(37, 211, 102, 0.18), transparent 34%),
+        radial-gradient(ellipse at 88% 78%, rgba(0, 197, 232, 0.22), transparent 36%),
+        linear-gradient(125deg, #183b50 0%, #10263b 48%, #172e48 100%) !important;
+}
+
+.contact-section::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 360px;
+    height: 360px;
+    top: -210px;
+    right: 8%;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 35px rgba(255, 255, 255, 0.025),
+        0 0 0 75px rgba(255, 255, 255, 0.02);
+}
+
+.contact-content h2 {
+    color: #ffffff !important;
+    text-shadow: 0 3px 18px rgba(0, 0, 0, 0.25);
+}
+
+.contact-description {
+    color: #e4edf5 !important;
+}
+
+/* Make the footer distinctly lighter and the name unmistakable */
+.footer {
+    background: linear-gradient(110deg, #1d4960 0%, #17364d 55%, #204b5d 100%) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.footer .logo,
+.footer-content .logo,
+.footer a.logo,
+.footer-content a.logo {
+    color: #ffffff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    font-size: 30px !important;
+    font-weight: 800 !important;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35) !important;
+}
+
+.footer .logo span,
+.footer-content .logo span,
+.footer a.logo span {
+    color: #ffb27f !important;
+}
+
+.footer-content p,
+.footer-content > a:last-child {
+    color: #f0f6fa !important;
+}
+
+.footer-content > a:last-child {
+    font-weight: 600;
+}
+
+.footer-content > a:last-child:hover {
+    color: #ffcfaa !important;
+}
