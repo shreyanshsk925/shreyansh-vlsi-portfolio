@@ -1661,3 +1661,9 @@ section#education div.container div.section-heading h2 span {
     color: #182b3a !important;
     -webkit-text-fill-color: #182b3a !important;
 }
+
+/* ===== MATCH SKILLS HEADING COLOUR WITH TECHNICAL ===== */
+#skills .section-heading h2 span {
+    color: #182b3a !important;
+    -webkit-text-fill-color: #182b3a !important;
+}
