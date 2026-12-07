@@ -1959,3 +1959,14 @@ a:focus-visible, button:focus-visible {
         left: -34px;
     }
 }
+
+
+/* ===== FINAL EDUCATION ORDER: PROFESSIONAL TO SSC ===== */
+#education .education-timeline {
+    display: flex !important;
+    flex-direction: column !important;
+}
+#education .education-timeline .timeline-card:nth-child(1) { order: 1 !important; }
+#education .education-timeline .timeline-card:nth-child(2) { order: 2 !important; }
+#education .education-timeline .timeline-card:nth-child(3) { order: 3 !important; }
+#education .education-timeline .timeline-card:nth-child(4) { order: 4 !important; }
