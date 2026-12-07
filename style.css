@@ -2012,3 +2012,29 @@ section .container .section-heading h2 span {
     -webkit-background-clip: border-box !important;
     background-clip: border-box !important;
 }
+
+
+/* SSC certificate link */
+.certificate-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+    padding: 10px 16px;
+    border: 1px solid rgba(151, 112, 255, 0.65);
+    border-radius: 9px;
+    background: rgba(125, 83, 230, 0.12);
+    color: #c8b5ff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.certificate-link:hover {
+    background: rgba(125, 83, 230, 0.24);
+    border-color: #a98aff;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
