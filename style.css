@@ -1828,3 +1828,21 @@ a:focus-visible, button:focus-visible {
         border: 1px solid #302844 !important;
     }
 }
+
+
+/* ===== FOOTER BRAND NAME: WHITE ===== */
+.footer .logo,
+.footer-content .logo,
+.footer a.logo,
+.footer-content a.logo {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+.footer .logo span,
+.footer-content .logo span,
+.footer a.logo span,
+.footer-content a.logo span {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
