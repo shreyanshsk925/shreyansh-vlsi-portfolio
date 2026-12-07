@@ -1536,3 +1536,23 @@ section#education div.container div.section-heading h2 span {
         height: 470px;
     }
 }
+
+
+/* ===== SOFT DARK CONTACT SECTION ===== */
+.contact-section {
+    background: #344653 !important;
+    color: #ffffff !important;
+    background-image: none !important;
+}
+
+.contact-content h2 {
+    color: #ffffff !important;
+}
+
+.contact-description {
+    color: #e6edf0 !important;
+}
+
+.contact-section .social-icons a {
+    background: #ffffff !important;
+}
