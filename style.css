@@ -1573,3 +1573,70 @@ section#education div.container div.section-heading h2 span {
 .contact-section .social-icons a {
     background: #ffffff !important;
 }
+
+
+/* ===== FEATURED APB-SPI PROJECT: DESIGN + VERIFICATION ===== */
+.project-card-featured {
+    grid-column: 1 / -1;
+    padding: 34px;
+    border-color: #d8e5e3;
+    background: linear-gradient(145deg, #ffffff 0%, #f7faf9 100%);
+}
+
+.project-card-featured .project-intro {
+    max-width: 850px;
+    margin-bottom: 24px;
+}
+
+.project-card-featured .project-detail {
+    padding: 22px 24px;
+    margin-top: 16px;
+    border: 1px solid #e1eae8;
+    border-left: 4px solid #4b8580;
+    border-radius: 10px;
+    background: #f3f7f6;
+}
+
+.project-card-featured .project-detail h4 {
+    margin-bottom: 7px;
+    color: #182b3a;
+    font-family: 'Outfit', sans-serif;
+    font-size: 17px;
+}
+
+.project-card-featured .project-detail p {
+    margin-bottom: 9px;
+}
+
+.project-card-featured .project-detail ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px 24px;
+    padding-left: 19px;
+    list-style: disc;
+    color: #52616b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.project-card-featured .project-detail li::marker {
+    color: #4b8580;
+}
+
+.project-card-featured .project-tags {
+    margin-top: 22px;
+}
+
+@media (max-width: 650px) {
+    .project-card-featured {
+        padding: 22px;
+    }
+
+    .project-card-featured .project-detail {
+        padding: 18px;
+    }
+
+    .project-card-featured .project-detail ul {
+        grid-template-columns: 1fr;
+    }
+}
