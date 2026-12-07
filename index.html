@@ -240,25 +240,49 @@
 
                 <div class="projects-grid">
 
-                    <article class="project-card">
+                    <article class="project-card project-card-featured">
 
                         <div class="project-top">
                             <span class="project-icon">01</span>
-                            <span class="project-status">In Progress</span>
+                            <span class="project-status">Completed</span>
                         </div>
 
-                        <h3>APB to SPI Protocol Verification</h3>
+                        <h3>APB-Based SPI Controller</h3>
 
-                        <p>
-                            A UVM-based verification project focused on
-                            verifying communication between APB and SPI
-                            protocols using SystemVerilog and UVM
-                            verification components.
+                        <p class="project-intro">
+                            End-to-end project covering both RTL design of an
+                            APB-based SPI controller and UVM-based functional
+                            verification of the design.
                         </p>
 
+                        <div class="project-detail">
+                            <h4>01 / RTL Design</h4>
+                            <p>Implemented the hardware design and its key interfaces.</p>
+                            <ul>
+                                <li>APB interface and SPI master controller</li>
+                                <li>Control and status register logic</li>
+                                <li>SPI clock generation</li>
+                                <li>Serial data transmission and reception</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-detail">
+                            <h4>02 / UVM Functional Verification</h4>
+                            <p>Developed a UVM testbench to verify the controller's functionality.</p>
+                            <ul>
+                                <li>APB and SPI agents with drivers and monitors</li>
+                                <li>Sequences and reset verification</li>
+                                <li>Register Abstraction Layer (RAL)</li>
+                                <li>Scoreboard-based data checking</li>
+                                <li>Functional coverage and QuestaSim simulation</li>
+                            </ul>
+                        </div>
+
                         <div class="project-tags">
+                            <span>Verilog</span>
                             <span>SystemVerilog</span>
                             <span>UVM</span>
+                            <span>RAL</span>
                             <span>APB</span>
                             <span>SPI</span>
                             <span>QuestaSim</span>
