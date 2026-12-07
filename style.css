@@ -1933,3 +1933,29 @@ a:focus-visible, button:focus-visible {
         left: -10px;
     }
 }
+
+
+/* Education timeline sequence: 4 (school) down to 1 (professional training) */
+.education-timeline .timeline-card::before {
+    content: attr(data-step);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    left: -42px;
+    top: 27px;
+    border: 2px solid #4b8580;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #31566b;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+    box-shadow: 0 0 0 4px rgba(75, 133, 128, 0.12);
+}
+@media (max-width: 650px) {
+    .education-timeline .timeline-card::before {
+        left: -34px;
+    }
+}
