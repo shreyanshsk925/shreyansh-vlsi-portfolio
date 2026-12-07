@@ -1556,3 +1556,20 @@ section#education div.container div.section-heading h2 span {
 .contact-section .social-icons a {
     background: #ffffff !important;
 }
+
+
+/* ===== CONTACT SECTION ONLY: SOFT DARK SLATE ===== */
+.contact-section {
+    background: #40535f !important;
+    background-image: none !important;
+    color: #ffffff !important;
+}
+.contact-content h2 {
+    color: #ffffff !important;
+}
+.contact-description {
+    color: #e8eef1 !important;
+}
+.contact-section .social-icons a {
+    background: #ffffff !important;
+}
