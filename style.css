@@ -1846,3 +1846,90 @@ a:focus-visible, button:focus-visible {
     color: #ffffff !important;
     -webkit-text-fill-color: #ffffff !important;
 }
+
+
+/* ===== LINKEDIN-STYLE EDUCATION TIMELINE ===== */
+.education-timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 8px 0 8px 42px;
+}
+
+.education-timeline::before {
+    content: "";
+    position: absolute;
+    top: 18px;
+    bottom: 18px;
+    left: 13px;
+    width: 2px;
+    background: linear-gradient(to bottom, #4b8580, #a9c7c2);
+}
+
+.education-timeline .timeline-card {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 26px 30px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.education-timeline .timeline-card::before {
+    content: "";
+    position: absolute;
+    left: -38px;
+    top: 31px;
+    width: 14px;
+    height: 14px;
+    border: 4px solid #4b8580;
+    border-radius: 50%;
+    background: var(--surface, #ffffff);
+    box-shadow: 0 0 0 4px rgba(75, 133, 128, 0.12);
+}
+
+.education-timeline .timeline-card::after {
+    content: "";
+    position: absolute;
+    left: -12px;
+    top: 32px;
+    width: 0;
+    height: 0;
+    border-top: 9px solid transparent;
+    border-bottom: 9px solid transparent;
+    border-right: 10px solid #e1eae8;
+}
+
+.education-timeline .timeline-card h3 {
+    margin: 8px 0 6px;
+}
+
+.education-timeline .timeline-card p {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 650px) {
+    .education-timeline {
+        padding-left: 32px;
+        gap: 17px;
+    }
+
+    .education-timeline::before {
+        left: 9px;
+    }
+
+    .education-timeline .timeline-card {
+        padding: 22px 19px;
+    }
+
+    .education-timeline .timeline-card::before {
+        left: -30px;
+    }
+
+    .education-timeline .timeline-card::after {
+        left: -10px;
+    }
+}
