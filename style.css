@@ -1670,3 +1670,9 @@ section#education div.container div.section-heading h2 span {
 .contact-description {
     color: #f0f4f5 !important;
 }
+
+/* ===== MATCH FEATURED PROJECTS HEADING COLOUR ===== */
+#projects .section-heading h2 span {
+    color: #182b3a !important;
+    -webkit-text-fill-color: #182b3a !important;
+}
