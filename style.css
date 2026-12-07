@@ -1640,3 +1640,18 @@ section#education div.container div.section-heading h2 span {
         grid-template-columns: 1fr;
     }
 }
+
+/* ===== FINAL REQUEST: PURE BLACK CONTACT SECTION ===== */
+.contact-section {
+    background: #000000 !important;
+    background-image: none !important;
+    color: #ffffff !important;
+}
+
+.contact-content h2 {
+    color: #ffffff !important;
+}
+
+.contact-description {
+    color: #e6edf0 !important;
+}
