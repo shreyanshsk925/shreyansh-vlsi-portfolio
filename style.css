@@ -1978,3 +1978,10 @@ a:focus-visible, button:focus-visible {
     color: #ffffff !important;
     -webkit-text-fill-color: #ffffff !important;
 }
+
+/* Make every section heading fully white, including highlighted second words */
+.section-heading h2,
+.section-heading h2 span {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
