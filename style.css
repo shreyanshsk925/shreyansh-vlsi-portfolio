@@ -1641,19 +1641,19 @@ section#education div.container div.section-heading h2 span {
     }
 }
 
-/* ===== SOFT SAGE CONTACT SECTION BACKGROUND ===== */
+/* ===== DARK SOFT SLATE CONTACT SECTION BACKGROUND ===== */
 .contact-section {
-    background: #E8F0EC !important;
+    background: #3F5055 !important;
     background-image: none !important;
-    color: #182b3a !important;
+    color: #ffffff !important;
 }
 
 .contact-content h2 {
-    color: #182b3a !important;
+    color: #ffffff !important;
 }
 
 .contact-description {
-    color: #43545d !important;
+    color: #E8EEF0 !important;
 }
 
 /* ===== MATCH FEATURED PROJECTS HEADING COLOUR ===== */
