@@ -1985,3 +1985,15 @@ a:focus-visible, button:focus-visible {
     color: #ffffff !important;
     -webkit-text-fill-color: #ffffff !important;
 }
+
+/* FINAL OVERRIDE: all words in every section title must be pure white */
+section .container .section-heading h2,
+section .container .section-heading h2 span {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    background: none !important;
+    background-image: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    opacity: 1 !important;
+}
