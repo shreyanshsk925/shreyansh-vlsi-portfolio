@@ -1997,3 +1997,18 @@ section .container .section-heading h2 span {
     background-clip: initial !important;
     opacity: 1 !important;
 }
+
+/* White title text for Projects, Education & Training, and Technical Skills */
+#projects .section-heading h2,
+#projects .section-heading h2 span,
+#education .section-heading h2,
+#education .section-heading h2 span,
+#skills .section-heading h2,
+#skills .section-heading h2 span {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    background: transparent !important;
+    background-image: none !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+}
